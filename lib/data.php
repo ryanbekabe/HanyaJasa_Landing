@@ -9,7 +9,7 @@ declare(strict_types=1);
 date_default_timezone_set('Asia/Jakarta');
 
 const API_LAYANAN = 'https://www.hanyajasa.com/api/layanan';
-const LAMA_CACHE = 300;
+const LAMA_CACHE = 10800; // 3 jam
 
 function folder_cache(): string
 {
